@@ -1,0 +1,65 @@
+  :root {
+  /* =========================================
+     1. PALET WARNA (IndoBank Corporate)
+     ========================================= */
+  --primary-blue: #0052cc;      /* Biru utama: tombol utama, aksen, link aktif */
+  --primary-blue-hover: #003d99;/* Biru lebih gelap saat tombol utama di-hover */
+  --dark-blue: #0a2540;         /* Biru tua: teks utama, judul, kontras tinggi */
+  --text-muted: #475569;        /* Abu-abu gelap: subjudul, deskripsi, teks sekunder */
+  --light-blue-bg: #f4f7fb;     /* Biru sangat muda: latar belakang section/halaman */
+  --hover-blue-bg: #f8fbff;     /* Biru pucat: latar belakang saat hover menu */
+  --border-color: #cbd5e1;      /* Abu-abu terang: garis batas (border) */
+  --white: #ffffff;             /* Putih bersih: latar header, card, teks tombol */
+  --black: #0f172a;             /* Hitam lembut untuk garis/ikon kontras tinggi */
+
+  /* =========================================
+     2. TIPOGRAFI
+     ========================================= */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Ukuran Font (Skala Rem) */
+  --font-xs: 0.75rem;           /* ~12px: catatan kaki, badge kecil */
+  --font-sm: 0.875rem;          /* ~14px: top bar (ID|EN), label, menu kecil */
+  --font-normal: 1rem;          /* ~16px: teks paragraf/body standar */
+  --font-md: 1.125rem;          /* ~18px: subjudul, lead text */
+  --font-lg: 1.5rem;            /* ~24px: judul card / sub-bagian */
+  --font-xl: 2.25rem;           /* ~36px: judul utama (Hero Heading) */
+
+  /* Ketebalan Font (Font Weight) */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* =========================================
+     3. SPACING (Skala Kelipatan 4px / 8px)
+     ========================================= */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* =========================================
+     4. RADIUS SUDUT & BAYANGAN (Shadow)
+     ========================================= */
+  --radius-sm: 6px;             /* Tombol kecil, input form */
+  --radius-md: 10px;            /* Card layanan, kotak promo */
+  --radius-lg: 16px;            /* Banner besar */
+  --radius-pill: 9999px;        /* Tombol kapsul / badge */
+
+  --shadow-sm: 0 2px 8px rgba(10, 37, 64, 0.06);
+  --shadow-md: 0 8px 24px rgba(10, 37, 64, 0.10);
+
+  /* =========================================
+     5. UKURAN LAYOUT & HEADER
+     ========================================= */
+    --header-top-height: 10px 70px 20px 20px;    /* Tinggi baris atas (ID|EN & Login) */
+    --header-down-height: 0 20px 0 20px;     /* Tinggi baris bawah (ID|EN & Login) */
+    --header-box: 10px;     /* Tinggi baris bawah (ID|EN & Login) */
+    --header-main-height: 72px;   /* Tinggi baris navigasi utama */
+    --container-max: 1200px;      /* Lebar maksimal konten di layar besar */
+    --padding-x-desktop: 48px;    /* Padding kiri-kanan standar desktop */
+    --padding-x-mobile: 20px;     /* Padding kiri-kanan standar HP */
+}
