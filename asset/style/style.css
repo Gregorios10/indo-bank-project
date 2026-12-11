@@ -1,0 +1,212 @@
+@import "../style/root.css";
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+}
+
+.dashboard-container {
+    position: relative;
+    width: 100%;
+}
+
+.background-website {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: fit-content;
+    height: auto;
+}
+
+.dashboard {
+    position: relative;
+    z-index: 2;
+}
+
+.header {
+    padding: 10px 0 0 0;
+}
+
+.header .header-atas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    /* margin-bottom: 10px; */
+    margin-left: 10px;
+    border-bottom: 1px solid var(--black);
+    padding: 5px 70px 10px 50px ;
+}
+
+.header .lang-selector {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.header .lang-selector .indonesia-language{
+   border-right: 1px solid var(--black);
+   padding-right: 10px;
+}
+
+
+.header-atas button {
+    border : none;
+    background-color: transparent;
+    font-size: var(--font-sd);
+}
+
+.header-atas button:hover {
+    color: var(--primary-blue);
+    cursor: pointer;
+}
+
+.header-atas .login-button {
+    text-transform: uppercase;
+    position: relative;
+    z-index: 1;
+    height: 50px;
+    width: 120px;
+    border: none;
+    background-color: transparent;
+    font-size: var(--font-sm);
+    cursor: pointer;
+}
+
+.header-atas .login-button:hover {
+    color: var(--white);
+}
+.header-atas .login-button::before {
+    text-transform: uppercase;
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: var(--white);
+    color: var(--black);
+    opacity: 0;
+    border-radius: var(--radius-none);
+    transition: opacity 0.3s ease, border-radius 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-atas .login-button:hover::before {
+    text-transform: uppercase;
+    opacity: 1;
+    border-radius: var(--radius-pill);
+    background-color: var(--primary-blue-hover);
+}
+
+.header-bawah {
+    display: flex;
+    justify-content: space-between;
+    margin: none;
+    padding: 0 25vh 0 0;
+}
+
+.header-bawah .image {  
+    padding: 10px 20px 10px 20px;
+}
+
+.header-bawah .image button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.header-bawah .image .logo-image {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+.header-bawah .option-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    /* gap: 50px; */
+}
+
+.header-bawah .option-menu button {
+    position: relative;
+    z-index: 1;
+    height: 70%;
+    width: 100px;
+    border: none;
+    background-color: transparent;
+    font-size: var(--font-sm);
+    cursor: pointer;
+   
+}
+
+.header-bawah .option-menu button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: var(--white);
+    color: var(--black);
+    opacity: 0;
+    border-radius: var(--radius-none);
+    transition: opacity 0.3s ease, border-radius 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-bawah .option-menu button:hover {
+    color: var(--white);
+}
+
+.header-bawah .option-menu button:hover::before {
+    opacity: 1;
+    border-radius: var(--radius-pill);
+    background-color: var(--primary-blue-hover);
+}
+
+.dashboard {
+    padding: var(--header-down-height);
+}
+
+.dashboard .main-dashboard{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.left-dashboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+
+ /* .title-dashboard {
+    font-size: 70px;
+    text-transform: uppercase;
+    color: var(--white);
+}
+
+.title-dashboard_2 {
+    font-size: 55px;
+    padding: 0 0 0 160px
+}
+
+.title-dashboard_3 {
+    font-size: 120px;
+    text-transform: uppercase;
+    padding: 0 0 0 50px;
+    color: var(--white);
+} */
+
+
+/* .right-dashboard .handphone-image {
+    height: 80vh;
+    width: auto;
+} */
+
+.dashboard-container .dashboard-main_1 {
+    height: auto;
+    width: 100%;
+    /* gap: none; */
+
+}
